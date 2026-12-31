@@ -6,6 +6,7 @@ title: "Changelog - des"
 
 ## Updates
 
++ **12/30/2026:** Art page update: Original, Transformers, Scraps. Diary update. Goodbye 2026...
 + **11/20/2026:** Art page update: Original, Coloring Pages, Kirby, Scraps. Thank you for 200,000 hits.
 + **11/14/2026:** Art page update: Bomberman, Megaman, Mad Rat Dead, Pokemon, Splatoon, Transformers, VSynth, Scraps. Manila artwork update.
 + **10/26/2026:** Art page launch. Thank you to Tip for the code!!! Added 2026 works and selected works from 2025 and before, for a start.

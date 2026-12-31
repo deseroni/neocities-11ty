@@ -6,7 +6,7 @@ title: "Blog - des"
 
 ## Blog
 
-### [Diary](blog/diary.html) - Last updated 9/13/2026
+### [Diary](blog/diary.html) - Last updated 12/30/2026
 
 <ul>
 {% for post in collections.diary | reverse %}

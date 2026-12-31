@@ -31,7 +31,7 @@ layout: 'layouts/normal.njk'
             <a href="./manila.html">Manila artwork</a>
         </p>
 		<p>
-			Last site update: 11/20/2026
+			Last site update: 12/30/2026
 		</p>
 	</div>
 </div>

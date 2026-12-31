@@ -4,6 +4,27 @@ layout: 'layouts/blog.njk'
 title: "Diary"
 tags: "diary-current"
 ---
+### 12/30/2026
+
+a large storm is passing through and it's hella cold.
+
+in addition to family gifts from Christmas, i got some games from my friends: logic paint+, karters 2, and rabbit and steel. i've been dying to play rabsteel and have spent a few nights learning the bosses on Normal. it paid off with two clears last night!
+
+<img width="48%" src="../images/diary/diary-2026-12-30a.jpg">
+<img width="48%" src="../images/diary/diary-2026-12-30b.jpg">
+
+i've agreed to playing some SMT games (3, 4, 4a, 5? idk yet), replay TWEWY, and clear more of my Steam library in 2027. hopefully i keep to that, what with PSO being so amazing and perfect. i will totally use cozy mini room to keep track of these goals, even the pomodoro timer to take breaks between lengthy gaming sessions.
+
+![](../images/diary/diary-2026-12-30c.jpg)
+
+### 12/25/2026
+
+Merry Christmas!
+
+<img width="60%" src="../images/diary/diary-2026-12-25.jpg">
+
+i got Kuro by Somato and a lot of Bath & Body Works items... wait for me, Luvmilk, i must use these first...
+
 ### 9/13/2026
 
 been hooked on gnocchi. it's cheap for 3 filling breakfasts, like 1 dollar a pop. (expensive)
